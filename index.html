@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عيد حب سعيد يا حبيبي ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&family=Amiri:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- 1. Login Screen (Was Lock Screen) -->
+    <div id="loginApp" class="screen active">
+        <div class="login-content">
+            <h1 class="moody-title">Welcome Moody ❤️</h1>
+            <div class="hearts-decoration">💕 ✨ 💖</div>
+            <p>أدخل تاريخنا المميز عشان تدخل 🔐</p>
+            <div class="input-group date-inputs">
+                <input type="number" id="dayInput" placeholder="يوم" min="1" max="31">
+                <input type="number" id="monthInput" placeholder="شهر" min="1" max="12">
+                <input type="number" id="yearInput" placeholder="سنة" min="2000" max="2030">
+            </div>
+            <button id="loginBtn">دخول</button>
+            <p id="loginError" class="error-msg"></p>
+        </div>
+    </div>
+
+    <!-- 2. Envelope Screen -->
+    <div id="envelopeApp" class="screen">
+        <div class="envelope-wrapper" id="envelope">
+            <div class="front"></div>
+            <div class="back"></div>
+            <div class="letter">
+                <div class="letter-content">
+                    <p class="date">✨ 6/2/2025 ✨</p>
+                    <p>زي انهارده كان احلي يوم في حيااتي🥹♥... (اضغط للدخول)</p>
+                </div>
+            </div>
+            <div class="lid one"></div>
+            <div class="lid two"></div>
+        </div>
+        <p class="hint">اضغط على الجواب عشان تفتحه 💌</p>
+    </div>
+
+    <!-- 3. First Message Overlay (Letter Content) -->
+    <div id="letterOverlay" class="screen overlay-screen">
+        <div class="paper-content">
+            <span class="close-btn" id="closeLetter">✖</span>
+            <div class="wax-seal"></div>
+            <div class="scroll-content">
+                <p class="date">✨ 6/2/2025 ✨</p>
+                <p>زي انهارده كان احلي يوم في حيااتي🥹♥ مش عارفه ازاي عدت سنه ع امتي فين وازاي بس الحقيقه سنه عدت واحنا
+                    مع بعض🥹♥ حبنا كبر وتعبنا واستحملنا وكملنا🥹♥ وكل حاجه نت مش مجرد خطيبي🥹♥ نت عشره عمر و صاحبي
+                    وحبيبي وكل دنيتي🥹♥ عموما حقيقي مشوفتش حلاوة الدنيا غير ونت معايا🥹♥ معرفتش يعني اي حب وتضحيه واخلاص
+                    غير معاك🥹♥ حرفيا عرفت معاك كل حاجه حلوه🥹♥ يفرحت قلبي بوجودك معاياا والله🥹♥</p>
+                <p>كل يوم بيعدي بحس قد اي ربنا رزقني بإنسان يستاهل كل حاجه حلوه في الدنيا🥹♥ سنه عدت ويارب العمر كله مع
+                    بعض ي حبيبي🥹♥ كل سنه ونت احلي هديه من ربنا ليا🥹♥ كل سنه ونت ومعايا وف ضهري وسند ليا وحبيبي وصاحب
+                    عمري🥹♥ كل سنين العمر ونت جمبي ي نورعيني🥹♥ ربنا يديمك ف حياتي ويسهل عليك كل صعب🥹♥ زي ما نت مسهل
+                    عليا الدنيا كلها ومحسسني ان كل حاجه تهون علشاني🥹♥ وحقيقي دا اعتراف مني لأخر يوم ف عمري🥹♥ ان عمري
+                    في حياتي ما هقدر اعوضك تاني ابدا🥹♥ وان من غيرك ولا اسوي اي حاجه نهائي🥹♥ ربنا يباركلي فيك ي
+                    نورعيني🥹♥</p>
+                <p>حابه اقولك ان مليش في دنيا دي غيرك🥹♥ وببقا عاوزه امسك فيك واقولك متسبنيش حتي لو دقيقه🥹♥ نا مليش
+                    غيرك والله🥹♥ ونت الحاجه الوحيده اللي متنفعش تبقى ذكرى بس🥹♥ انا عارفه والله ان بزعلك مني كتير
+                    وبدايقك كمان ومقصره معاك🥹♥ بس والله مقدرش استغنى عنك ابدا🥹♥ عشان انت بقيت كل حاجه حلوه في حياتي🥹♥
+                    بس انا والله معنديش استعداد اخسرك🥹♥ ده انت اخر امل ليا🥹♥ بس انا و بقيت اخاف اخسرك🥹♥ بس انا بحبك
+                    وحبي ليك كل يوم بيزيد عن اليوم اللي قبله🥹♥ وبجد والله مش كلام🥹♥</p>
+                <p>انا جوايا كلام كتير اوي بس مش عارفه اعبر🥹♥ بس مهما قولت ومهما حاولت اوصف حبي ليك مش اعرف🥹♥ بس كل
+                    اللي اقدر اقوله ان عرفتك صدفه وكانت أجمل واحسن صدفه🥹♥ واجمل واحسن شخص عرفتو ف حياتي🥹♥ بجد أنت
+                    عوضتني عن حاجات كتير اووي ف حياتي🥹♥ ربنا يخليك ليا يا نور عينى ومتحرمش منك ابدا يروحي🥹♥ بحبك سنة
+                    عدت معاك بحلوها ومرها🥹♥ وسنة هبتديها بيك🥹♥ ويارب طول العمر🥹♥ وإنشاء الله مش آخر سنة لينا مع
+                    بعض🥹♥ وهنفضل مكملين لو الدنيا كلها وقعت🥹♥ أنا وأنت هنفضل مكملين مع بعض وماسكين في أيد بعض🥹♥</p>
+                <p>حبيتك وحبيت ضحكتك اللي منورة حياتي ودنيتي🥹♥ بحبك وهفضل احبك العمر كلو لحد ما يجي الوقت اللي يبقي
+                    الحب ده ف بيتك🥹♥ أنت هدية من ربنا بعتهالي🥹♥ أنت اللي عرفت معاة معني الحب ومعني الاهتمام ومعني
+                    الثقة🥹♥ وكل حاجة بجد🥹♥ أنت أبني وأبويا واخويا وصحبي وحبيبي ودنيتي واهلي وناسي وسندي وضهري ونور
+                    عيني من جوة🥹♥ گل سنة وأحنا بينا خناقات كتير ونكد كتير😂♥ عارف يعمري لما بيقولوا إن الحياه فيها
+                    حاجات كتير حلوه بس بتيجي مره واحده ومبتتكررش كتير 🥹♥ كنت دايما بسمع الجمله دي واسكت بس دلوقتي بقيت
+                    مصدقها علشان انت الحاجه اللي حصلتلي مره ومش ناوي ابدا اضيعها من ايدي 🥹♥</p>
+                <p>انت اجمل صدفه دخلت حياتي من غير ما اطلبها ولما دخلت كل حاجه اتغيرت بجد 🥹♥ انت الشخص اللي وجوده بيريح
+                    قلبي بيفرحني من غير م احاول بتفهمني من غير م اتكلم بتطمني 🥹♥ انت مش بس حبيبي انت عشرت عمري وضهري
+                    وسندي 🥹♥ انت الامان الشخص اللي لما كل الناس بتخذلني بتفضل انت جمبي بتسمعني وبتسندني 🥹♥ انا مش
+                    دايما بعرف اعبر عن اللي جوايا بفتكر كل لحظه حلوه بينا كل كلمه قلتهالي كل ضحكه ضحكناها سوا كل مره
+                    حسيت انك ليا وبس 🥹♥ بفتكر اول مره اتكلمنا وازاي قلبي وقتها حس انك مختلف وفعلا حنيتك وحبك اللي ملوش
+                    وصف 🥹♥ انت الحب اللي بيكبر كل يوم مش بيقل انت العشق اللي مستحيل يخلص لانك كل مره بتدخل قلبي اكتر
+                    🥹♥</p>
+                <div class="btn-container">
+                    <button id="enterWorldBtn" class="primary-btn">ادخل العالم بتاعنا 🌍❤️</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 4. Main App (Memories & Video) -->
+    <div id="mainApp" class="screen">
+        <!-- Navigation -->
+        <nav class="navbar">
+            <button class="nav-btn active" data-target="memories">ذكرياتنا 📸</button>
+            <button class="nav-btn" data-target="videoSection">الفيديو 🎥</button>
+            <a href="story.html" class="nav-btn">قصتنا ⏳</a>
+            <a href="games.html" class="nav-btn">ألعابنا 🎮</a>
+            <a href="index.html" class="nav-btn logout-btn" style="background: #333; color: white;">خروج 🔒</a>
+        </nav>
+
+        <div class="content-container">
+            <!-- Memories Section -->
+            <div id="memories" class="section active">
+                <div class="gallery-grid">
+                    <!-- Specific Photo with Envelope -->
+                    <div class="photo-card featured-card">
+                        <img src="us.jpg" alt="Our Photo" class="main-photo">
+                        <div class="envelope-container-small romantic-btn" id="specialEnvelope">
+                            <span class="envelope-icon">💌</span>
+                            <span class="envelope-text">رسالة ليك يا روحي</span>
+                        </div>
+                    </div>
+
+                    <div class="divider-decoration">
+                        <span>💕 ~ ♾️ ~ 💕</span>
+                        <div class="timeline-arrow">↓</div>
+                    </div>
+
+                    <!-- New Photo with Arrow Interaction -->
+                    <div class="photo-card featured-card">
+                        <img src="eid.jpg" alt="Eid Photo" class="main-photo">
+                        <div class="arrow-container romantic-btn" id="arrowReveal">
+                            <span class="arrow-icon">🦋</span>
+                            <span class="arrow-text">ذكرياتنا الحلوة</span>
+                        </div>
+                    </div>
+
+                    <div class="divider-decoration">
+                        <span>✨ ~ 💍 ~ ✨</span>
+                        <div class="timeline-arrow">↓</div>
+                    </div>
+
+                    <!-- Wedding Photo with Heart Button -->
+                    <div class="photo-card featured-card">
+                        <img src="wedding.jpg" alt="Wedding Photo" class="main-photo">
+                        <div class="heart-btn-container romantic-btn" id="heartReveal">
+                            <span class="heart-icon-btn">💖</span>
+                            <span class="heart-text">وعد العمر كله</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Video Section -->
+        <div id="videoSection" class="section">
+            <div class="chic-video-wrapper">
+                <div class="section-hearts">
+                    <div class="floating-heart" style="left: 10%; animation-delay: 0s;">❤️</div>
+                    <div class="floating-heart" style="left: 30%; animation-delay: 2s;">💖</div>
+                    <div class="floating-heart" style="left: 50%; animation-delay: 4s;">✨</div>
+                    <div class="floating-heart" style="left: 70%; animation-delay: 1s;">💘</div>
+                    <div class="floating-heart" style="left: 90%; animation-delay: 3s;">💝</div>
+                </div>
+                <div class="video-frame">
+                    <video id="mainVideo" controls>
+                        <source src="WhatsApp%20Video%202026-02-08%20at%204.35.48%20PM.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+                <div class="chic-message-card">
+                    <h3>رسالة خاصة ليك 🎬❤️</h3>
+                    <div class="message-content-scroll">
+                        <p>عيد حب سعيد يا حبيبي♥<br>
+                            بحبك بطريقة ملهاش وصف انت حبيبي وحب عمري وجوا قلبي بحبك في تفاصيلك الصغيرة في كلامك في
+                            طريقتك في
+                            اهتمامك وحتى في لحظات سكوتك♥ بحبك لما تطمني ولما تقلق عليا ولما تحاول حتى لو تعبان🥹♥
+                            بحب
+                            إحساسي وأنا بكلمك وبحب الأمان اللي بحسه لما تبقى موجود كأني في حتة آمنة مهما الدنيا برا
+                            عاملة
+                            إزاي🥹♥ يمكن ما بكونش دايماً بعرف أعبر عن اللي جوايا ويمكن ساعات أتلخبط في كلامي بس
+                            صدقني إحساسي
+                            ناحيتك حقيقي او🥹🥹♥ إنت مش شخص عادي في حياتي إنت حد فارق بدعيلك من قلبي وبخاف عليك
+                            وأفرح
+                            لفرحك
+                            كأنها فرحتي🥹♥ بقيت لما أفكر في المستقبل اسمك ييجي لوحده من غير ما أستدعيه🥹♥ بحبك عشان
+                            بتخليني
+                            اهم حاجه ف حياتك إني ليا مكانة🥹♥ بحبك عشان معاك بكون على طبيعتي من غير ما أتصنع ولا
+                            أغير
+                            نفسي🥹♥ بحبك عشان حتى زعلك علي بحسه حب وحتى خوفك بحسه أمان🥹♥<br>
+                            في عيد الحب ده أنا مش عايزه وعود كبيره ولا كلام مثالي🥹♥ أنا عايزه وجودك عايزه نكمل سوا
+                            نضحك سوا
+                            ونعدي أي حاجة بإيدينا في إيد بعض🥹♥ عايزه أفضل دائماً أحس إن في حد سندي وأنا سنده إننا
+                            نطبطب على
+                            بعض من الدنيا مش نزودها علينا🥹♥<br>
+                            كل سنة وإنت حبي وأماني حبيب قلبي والحلو اللي في دنيتي🥹♥ كل سنة وإنت الشخص اللي قلبي
+                            اختاره من
+                            غير ما يفكر وكل عيد حب وإنت أقرب حد لقلبي وأغلى حاجة عندي🥹♥</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+    </div>
+
+    <!-- Audio Player -->
+    <audio id="bgMusic" loop>
+        <source src="WhatsApp%20Audio%202026-02-08%20at%204.54.59%20PM.mp4" type="audio/mp4">
+    </audio>
+    <button id="musicToggle" class="music-float-btn">🎵</button>
+
+    <!-- Overlays Moved to Body Root (to avoid CSS Transform clipping) -->
+    <!-- Hidden Message Overlay for specific photo -->
+    <div id="specialMessageOverlay" class="special-overlay">
+        <div class="special-content">
+            <span class="close-special">✖</span>
+            <p class="handwritten-text">عايزه اقولك ان اليوم كان جويا فرحه كبيره خلاص نا مللكك
+                قدام الناس كلها برغم التوتر و كل الي حصل بس ف الاخر عدينا كل ده و بيقنا مع بعض 🥹</p>
+        </div>
+    </div>
+
+    <!-- Hidden Message Overlay for Eid photo -->
+    <div id="eidMessageOverlay" class="special-overlay">
+        <div class="special-content">
+            <span class="close-special" id="closeEid">✖</span>
+            <p class="handwritten-text">كان اول عيد لينا مع بعض بس صدقني كميه فرحه كانت
+                جوايا نك معايا اول يوم عيد يمكن ده مش بيبان بس صدقني من جويا بفرح جدا لاي
+                وقت بتبق معايا في و ببق عايزاك معايا ديما من غيرك فرحتي مش بتكمل ربنا يخليك
+                ليا يروحي و نفضل مع بعض يحبيبي 🥹♥</p>
+        </div>
+    </div>
+
+    <!-- Hidden Message Overlay for Wedding photo -->
+    <div id="weddingMessageOverlay" class="special-overlay">
+        <div class="special-content">
+            <span class="close-special" id="closeWedding">✖</span>
+            <p class="handwritten-text">بعشقككك ربناا يخلينا لبعض و نفضل مع بعض لاخر العمر🌏🌚♥</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

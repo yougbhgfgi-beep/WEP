@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>حلم العمر 🥹♥</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&family=Amiri:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+</head>
+
+<body class="story-page-body">
+
+    <!-- Navigation -->
+    <nav class="navbar" style="position: absolute; top: 20px; z-index: 10;">
+        <a href="index.html?auth=true" class="nav-btn">ذكرياتنا 📸</a>
+        <button class="nav-btn active" style="background: #dc143c; color: white;">قصتنا ⏳</button>
+        <a href="games.html" class="nav-btn">ألعابنا 🎮</a>
+        <a href="index.html" class="nav-btn logout-btn" style="background: #333; color: white;">خروج 🔒</a>
+    </nav>
+
+    <div id="loveCounter" class="section active"
+        style="display: flex; flex-direction: column; gap: 30px; padding: 50px 0; align-items: center;">
+        <!-- Story Counter -->
+        <div class="counter-container">
+            <h2 style="font-size: 1.8rem; margin-bottom: 5px;">بداية حكايتنا ❤️</h2>
+            <div class="date-display" style="font-size: 1.4rem; margin-bottom: 15px;">6 / 2 / 2025</div>
+            <div class="timer-grid">
+                <div class="time-box"><span id="s-years">0</span><label>سنة</label></div>
+                <div class="time-box"><span id="s-months">0</span><label>شهر</label></div>
+                <div class="time-box"><span id="s-days">0</span><label>يوم</label></div>
+                <div class="time-box"><span id="s-hours">0</span><label>ساعة</label></div>
+                <div class="time-box"><span id="s-minutes">0</span><label>دقيقة</label></div>
+                <div class="time-box"><span id="s-seconds">0</span><label>ثانية</label></div>
+            </div>
+        </div>
+
+        <!-- Engagement Counter -->
+        <div class="counter-container"
+            style="background: rgba(255, 255, 255, 0.15); border: 2px solid rgba(255, 77, 109, 0.3);">
+            <h2 style="font-size: 1.8rem; margin-bottom: 5px;">حلم العمر (الخطوبة) 💍</h2>
+            <div class="date-display" style="font-size: 1.4rem; margin-bottom: 15px;">11 / 7 / 2025</div>
+            <div class="timer-grid">
+                <div class="time-box"><span id="e-years">0</span><label>سنة</label></div>
+                <div class="time-box"><span id="e-months">0</span><label>شهر</label></div>
+                <div class="time-box"><span id="e-days">0</span><label>يوم</label></div>
+                <div class="time-box"><span id="e-hours">0</span><label>ساعة</label></div>
+                <div class="time-box"><span id="e-minutes">0</span><label>دقيقة</label></div>
+                <div class="time-box"><span id="e-seconds">0</span><label>ثانية</label></div>
+            </div>
+        </div>
+        <p class="counter-footer" style="margin-top: 10px;">ومكملين العمر كله سوا إن شاء الله ❤️♾️</p>
+    </div>
+
+    <!-- Audio Player -->
+    <audio id="bgMusic" loop>
+        <source src="WhatsApp%20Audio%202026-02-08%20at%204.54.59%20PM.mp4" type="audio/mp4">
+    </audio>
+    <button id="musicToggle" class="music-float-btn">🎵</button>
+    <script src="script.js"></script>
+</body>
+
+</html>
